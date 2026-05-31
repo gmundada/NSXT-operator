@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- nsxt_v1alpha1_nsxtsecuritygroup.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples

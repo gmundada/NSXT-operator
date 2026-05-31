@@ -1,0 +1,20 @@
+apiVersion: nsxt.nsxt.vmware.com/v1alpha1
+kind: NSXTSecurityGroup
+metadata:
+  labels:
+    app.kubernetes.io/name: p09995-my-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: nsxtsecuritygroup-sample
+  namespace: default
+spec:
+  displayName: "Web Servers Security Group"
+  description: "Security group for web server VMs"
+  tags:
+    - scope: "environment"
+      tag: "production"
+    - scope: "tier"
+      tag: "web"
+  scope: "/infra/domains/default"
+  nsxtManagerRef:
+    name: nsxt-manager-credentials
+    namespace: nsxt-operator-system
